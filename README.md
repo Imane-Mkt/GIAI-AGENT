@@ -1,7 +1,7 @@
 
 # GAIA Q&A Agent — Starter
 
-A minimal, testable Q&A agent you can run on GAIA-style questions (with web browsing, PDF parsing, and OCR).
+A minimal, testable Q&A agent that can be run on GAIA-style questions (with web browsing, PDF parsing, and OCR).
 
 ## 0) Clone & bootstrap
 ```bash
@@ -66,8 +66,8 @@ python -m gaia_agent.run --input data/sample_questions.jsonl --out answers.csv
 
 ## 5) Notes
 - The agent keeps answers short (single line). Adjust `normalize_answer` if GAIA requires stricter formatting.
-- OCR requires Tesseract to be installed on your system (`tesseract` binary). Without it, the agent skips OCR gracefully.
-- Replace the LLM in `llm.py` if you prefer another provider or a local model.
+- OCR requires Tesseract to be installed on system (`tesseract` binary). Without it, the agent skips OCR.
+- Replace the LLM in `llm.py` if prefer another provider or a local model.
 
 ## 6) Make commands (optional)
 ```bash
