@@ -1,0 +1,16 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaia-agent"
+version = "0.1.0"
+description = "Minimal Q&A agent scaffold for GAIA benchmark"
+authors = [{name = "You"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gaia_agent*"]
